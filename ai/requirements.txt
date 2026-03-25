@@ -1,0 +1,17 @@
+flask==3.0.3
+flask-cors==4.0.1
+python-dotenv==1.0.1
+numpy==1.26.4
+Pillow==10.4.0
+requests==2.32.3
+
+# For model inference (install separately if heavy):
+# tensorflow==2.16.1
+# tensorflow-lite==2.14.0
+# opencv-python-headless==4.9.0.80
+# matplotlib==3.8.4
+
+# For training:
+# tensorflow==2.16.1
+# scikit-learn==1.4.2
+# matplotlib==3.8.4

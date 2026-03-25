@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+.vite/
+
+# Environment variables — NEVER commit these
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Uploaded files (runtime artifacts)
+backend/uploads/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+ai/venv/
+ai/.venv/
+ai/__pycache__/
+ai/routes/__pycache__/
+ai/services/__pycache__/
+ai/train/__pycache__/
+*.egg-info/
+dist/
+build/
+
+# AI model weights (large files — store on HuggingFace/Drive)
+ai/models/*.h5
+ai/models/*.keras
+ai/models/*.tflite
+ai/data/
+
+# Coverage
+coverage/
+.nyc_output/
